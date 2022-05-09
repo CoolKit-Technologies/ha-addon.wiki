@@ -11,3 +11,9 @@
 ![image](https://user-images.githubusercontent.com/87517449/167370028-42271b2a-f9dc-4bb0-b720-3e52b07180ff.png)
 
 * After adding the address , Click **CLOSE**, you can see the newly added eWeLink Smart Home Add-on at Add-on Store page . Click the **eWeLink Smart Home** card to open the add-on information page, click **INSTALL** and wait for the installation to complete.
+
+![image](https://user-images.githubusercontent.com/87517449/167370490-50b4101b-6462-4bf1-ae7c-5d524ff38b5b.png)
+
+![image](https://user-images.githubusercontent.com/87517449/167370510-f0b00ae5-98d3-45c3-8131-124be120b772.png)
+
+* Once it is done, click **START** to enable the “eWeLinkSmartHome” Add-on. Note: To facilitate quick access to the eWeLink Smart Home Add-on, you can enable the **Show inside bar** option.
