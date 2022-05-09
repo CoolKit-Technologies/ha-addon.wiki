@@ -17,3 +17,7 @@
 ![image](https://user-images.githubusercontent.com/87517449/167370510-f0b00ae5-98d3-45c3-8131-124be120b772.png)
 
 * Once it is done, click **START** to enable the “eWeLinkSmartHome” Add-on. Note: To facilitate quick access to the eWeLink Smart Home Add-on, you can enable the **Show inside bar** option.
+
+![image](https://user-images.githubusercontent.com/87517449/167370906-d1260243-92ba-4ecb-9f5a-352e3af7ed3a.png)
+
+> Tip: You need to change the home_assistant_url if you are using docker or other versions of Home Assistant that is not Home Assistant OS.
