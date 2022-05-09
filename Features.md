@@ -1,0 +1,1 @@
+* Support eWeLink switches and sockets now. More eWeLink Support devices are coming in later versions.
